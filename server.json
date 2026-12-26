@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ryffar/linkedin-mcp",
+  "title": "Ryffar LinkedIn MCP",
+  "description": "Draft LinkedIn posts in your voice, schedule content, manage comments, and engage via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ryffar.com/features/linkedin-mcp",
+  "repository": {
+    "url": "https://github.com/ryffar/ryffar-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://ryffar.com/favicon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ryffar.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token formatted as 'Bearer ryf_mcp_<your_key>' from Ryffar Dashboard -> Settings -> API Keys.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
